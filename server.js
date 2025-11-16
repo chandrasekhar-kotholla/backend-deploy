@@ -1,6 +1,6 @@
 const express = require("express");
 const cors = require("cors");
-const { sessions, botResponse } = require("./mockData");
+const { sessions, botResponse } = require("./temp");
 
 const app = express();
 app.use(cors());
